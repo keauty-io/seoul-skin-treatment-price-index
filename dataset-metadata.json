@@ -1,0 +1,20 @@
+{
+  "title": "Seoul Skin & Aesthetic Treatment Price Index (2026, 322 Clinics)",
+  "id": "<your-kaggle-username>/seoul-skin-treatment-price-index-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "2026 Seoul dermatology & aesthetic menu price medians across 67 treatments (110 doses) with 10% VAT breakdown",
+  "description": "Aggregated 2026 Seoul dermatology and aesthetic skin clinic menu price benchmarks covering 67 procedures and 110 standardized dose tiers compiled from 322 Seoul clinics by Keauty (https://keauty.io/en/seoul-skin-treatment-prices/). Includes 25th percentile, median, and 75th percentile prices in KRW (both pre-VAT and 10% VAT-inclusive following the Dec 31, 2025 expiration of South Korea's tourist cosmetic VAT refund), plus USD/TWD/HKD/CNY conversions and multilingual treatment labels (English, Simplified Chinese, Taiwan Traditional Chinese, Hong Kong Traditional Chinese).",
+  "keywords": [
+    "healthcare",
+    "medical tourism",
+    "south korea",
+    "pricing",
+    "dermatology",
+    "skincare",
+    "economics"
+  ]
+}

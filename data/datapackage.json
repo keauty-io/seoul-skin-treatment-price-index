@@ -1,0 +1,148 @@
+{
+  "profile": "tabular-data-package",
+  "name": "seoul-skin-treatment-price-index",
+  "title": "Seoul Skin & Aesthetic Treatment Price Index (2026)",
+  "description": "Aggregated 2026 Seoul dermatology and aesthetic clinic menu prices across 67 treatments (110 standardized dose tiers) compiled from 322 Seoul clinics by Keauty.",
+  "version": "2026.12",
+  "homepage": "https://keauty.io/en/seoul-skin-treatment-prices/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "keywords": [
+    "seoul",
+    "korea",
+    "dermatology",
+    "aesthetic-medicine",
+    "skin-clinic",
+    "medical-tourism",
+    "pricing",
+    "ultherapy",
+    "thermage",
+    "rejuran"
+  ],
+  "contributors": [
+    {
+      "title": "Keauty Global Inc.",
+      "path": "https://keauty.io/en/about/",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "seoul-skin-treatment-prices-2026-12",
+      "path": "seoul-skin-treatment-prices-2026-12.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "treatment_slug",
+            "type": "string",
+            "description": "Canonical treatment identifier matching keauty.io/en/treatments/{slug}/"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Treatment category: lifting, boosters, injectables, lasers, or iv"
+          },
+          {
+            "name": "is_primary_tier",
+            "type": "boolean",
+            "description": "Whether this row is the primary reference dose for the treatment"
+          },
+          {
+            "name": "label_en",
+            "type": "string",
+            "description": "Treatment and standardized dose in English"
+          },
+          {
+            "name": "label_zh_hans",
+            "type": "string",
+            "description": "Treatment and standardized dose in Simplified Chinese"
+          },
+          {
+            "name": "label_zh_hant_tw",
+            "type": "string",
+            "description": "Treatment and standardized dose in Traditional Chinese (Taiwan)"
+          },
+          {
+            "name": "label_zh_hant_hk",
+            "type": "string",
+            "description": "Treatment and standardized dose in Traditional Chinese (Hong Kong)"
+          },
+          {
+            "name": "clinic_count",
+            "type": "integer",
+            "description": "Number of Seoul clinics contributing a matching regular menu price"
+          },
+          {
+            "name": "p25_krw_ex_vat",
+            "type": "integer",
+            "description": "25th percentile clinic menu price in KRW (before 10% VAT)"
+          },
+          {
+            "name": "median_krw_ex_vat",
+            "type": "integer",
+            "description": "Median clinic menu price in KRW (before 10% VAT)"
+          },
+          {
+            "name": "p75_krw_ex_vat",
+            "type": "integer",
+            "description": "75th percentile clinic menu price in KRW (before 10% VAT)"
+          },
+          {
+            "name": "p25_krw_inc_vat",
+            "type": "integer",
+            "description": "25th percentile clinic price in KRW including 10% VAT"
+          },
+          {
+            "name": "median_krw_inc_vat",
+            "type": "integer",
+            "description": "Median clinic price in KRW including 10% VAT"
+          },
+          {
+            "name": "p75_krw_inc_vat",
+            "type": "integer",
+            "description": "75th percentile clinic price in KRW including 10% VAT"
+          },
+          {
+            "name": "median_usd_inc_vat",
+            "type": "integer",
+            "description": "Approximate median price in USD (inc. 10% VAT, FX as of 2026-12-03)"
+          },
+          {
+            "name": "median_twd_inc_vat",
+            "type": "integer",
+            "description": "Approximate median price in TWD (inc. 10% VAT, FX as of 2026-12-03)"
+          },
+          {
+            "name": "median_hkd_inc_vat",
+            "type": "integer",
+            "description": "Approximate median price in HKD (inc. 10% VAT, FX as of 2026-12-03)"
+          },
+          {
+            "name": "median_cny_inc_vat",
+            "type": "integer",
+            "description": "Approximate median price in CNY (inc. 10% VAT, FX as of 2026-12-03)"
+          },
+          {
+            "name": "collected_on",
+            "type": "date",
+            "description": "Snapshot collection date (YYYY-MM-DD)"
+          },
+          {
+            "name": "keauty_treatment_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Canonical Keauty clinical & pricing reference page"
+          }
+        ]
+      }
+    }
+  ]
+}

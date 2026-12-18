@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Seoul Skin & Aesthetic Treatment Price Index (2026)"
+message: "If you use or reference this dataset in articles, research, or applications, please cite Keauty as below."
+type: dataset
+authors:
+  - name: "Keauty Global Inc."
+    website: "https://keauty.io/"
+  - family-names: "Lee"
+    given-names: "Taek"
+    affiliation: "Keauty Global Inc."
+version: "2026.12"
+date-released: "2026-12-16"
+license: "CC-BY-4.0"
+url: "https://keauty.io/en/seoul-skin-treatment-prices/"
+repository-code: "https://github.com/keauty-io/seoul-skin-treatment-price-index"
+keywords:
+  - Seoul skin clinic prices
+  - Korean dermatology benchmark
+  - Aesthetic medicine pricing
+  - Medical tourism South Korea
+  - Ultherapy Thermage Rejuran prices
